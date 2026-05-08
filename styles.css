@@ -1,0 +1,138 @@
+body {
+    background: url("зоряне небо.jpg"); /*фон*/
+    font-family: 'Exo 2', sans-serif; /* шрифт */
+    font-size: 18px;
+}
+
+a {
+    color: #f39f93;
+    padding: 5px;
+}
+
+header {
+    display: flex; /*спосіб вирівнювання блоків в середині*/
+    justify-content: space-between; /* внутрішні блоки вирівнюємо по горизонталі, поставивши між ними пропуск*/
+    align-items: center; /* вирівнювання по вертикалі по центру*/
+    padding-left: 60px;
+    padding-right: 40px;
+
+}
+
+.header-img {
+    border-radius: 50%;
+}
+
+.header-text{
+    background-color: rgba(189, 39, 19, 0.5);
+    padding: 20px 20px;
+    border-radius: 10px; /* щоб закруглити кути прямокутника */
+}
+
+footer {
+    display: flex; /*спосіб вирівнювання блоків в середині*/
+    justify-content: center; /* внутрішні блоки вирівнюємо по центру*/
+    background-color: transparent;
+    margin-top: 60px;
+    color: white;
+}
+
+.footer-text{
+    background-color: rgba(189, 39, 19, 0.5);
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0 auto;
+    text-align: center;
+    text-transform: uppercase; /* великі букви*/
+    font-size: 50px;
+    color: #d86859;
+}
+
+h2 {
+    text-align: center;
+    text-transform: uppercase;
+    color: #d86859;
+}
+
+h3 {
+    text-align: center;
+}
+
+
+.info {
+    width: 80%;
+    margin: 0 auto; /* вирівнювання по центру */
+    border: 2px solid #bd2713;
+    border-radius: 10px; /* округлюємо края*/
+    padding: 8px;
+    margin-top: 55px;
+    background-color: rgba(0, 0, 0, 0.7); /* чорний колір + прозорість */
+    color: white;
+    text-align: justify;
+    position: relative; /* для того щоб  елемент з позицією абсолют не виходив за межі цього блоку*/
+}
+
+.info-content {
+    width: 70%;
+}
+
+.info-content-text {
+
+}
+
+.info-content-img {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    border: 2px solid #d86859;
+    border-radius: 10px;
+
+
+    /* Додаємо плавність
+     0.3s - тривалість анімації
+    ease-in-out - робить анімацію м'якшою на початку і в кінці */
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer; /*Змінює курсор миші*/
+}
+
+.info-content-img:hover {
+    transform: scale(1.2);/* Збільшуємо у 1.2 рази від оригінального розміру */
+}
+
+.author-block {
+    position: relative;
+
+}
+
+ .author-img {
+    visibility: hidden; /* Ховоємо блок*/
+    width: 300px;
+    position: absolute; /*можна керувати позицією елементу в межах батьківського блоку який має position: relative;*/
+    right: 0;
+    z-index: 1000; /*Щоб автор блок припояві не перекривався іншими блоками інфо*/
+    border: 2px solid #d86859;
+    border-radius: 7px;
+}
+
+.author-block:hover .author-img {
+    /* Робимо видимою */
+    visibility: visible;
+
+    /* Повертаємо у фінальну позицію (піднімаємо вгору) */
+    transform: translateX(-50%) translateY(0);
+}
+
+
+.author-text{
+    color: white;
+    text-align: start;
+    cursor: pointer;
+}
+
+.more {
+    font-size: 50px;
+    text-transform: uppercase;
+    color: #d86859;
+}
